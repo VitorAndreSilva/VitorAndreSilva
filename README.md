@@ -2,7 +2,7 @@
 
 - I'm 17 years old
 - Study <strong>Técnico em Informática para Internet</strong> at <strong>IFC - Campus Araquari</strong>
-- 2º year of high school
+- 3º year of high school
 - Most used languages: Python and JavaScript
 - Learning frontend and backend with frameworks (Vue.js, Django, React)
 - Main projects: [Sistema de Estoque de Livraria](https://github.com/VitorAndreSilva/livraria), [Manipulando imagens SVG](https://github.com/VitorAndreSilva/svgIntegrador)

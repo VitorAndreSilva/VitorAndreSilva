@@ -1,6 +1,6 @@
 ### Welcome! I am Vitor André!
 
-- I'm 17 years old
+- I'm 18 years old
 - Study <strong>Técnico em Informática para Internet</strong> at <strong>IFC - Campus Araquari</strong>
 - 3º year of high school
 - Most used languages: Python and JavaScript

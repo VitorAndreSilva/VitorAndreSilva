@@ -66,11 +66,10 @@ O projeto utiliza uma arquitetura que separa o processamento das requisições H
 [Conheça o projeto](https://github.com/VitorAndreSilva?tab=repositories&q=downloader)
 
 ## Estatísticas do GitHub
-
 <div align="center">
-  <img height="165" alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=VitorAndreSilva&show_icons=true&hide_border=true&bg_color=0d1117&title_color=60a5fa&text_color=c9d1d9&icon_color=60a5fa&locale=pt-br" />
+  <img height="165" alt="Estatísticas do GitHub" src="https://github-stats-extended.vercel.app/api?username=VitorAndreSilva&show_icons=true&hide_border=true&bg_color=0d1117&title_color=60a5fa&text_color=c9d1d9&icon_color=60a5fa&locale=pt-br" />
 
-  <img height="165" alt="Linguagens mais utilizadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VitorAndreSilva&layout=compact&hide_border=true&bg_color=0d1117&title_color=60a5fa&text_color=c9d1d9&langs_count=8&locale=pt-br" />
+  <img height="165" alt="Linguagens mais utilizadas" src="https://github-stats-extended.vercel.app/api/top-langs/?username=VitorAndreSilva&layout=compact&hide_border=true&bg_color=0d1117&title_color=60a5fa&text_color=c9d1d9&langs_count=8&locale=pt-br" />
 </div>
 
 ## Atividade e contribuições
